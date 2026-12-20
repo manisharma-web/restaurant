@@ -153,12 +153,17 @@ function placeOrderWhatsApp() {
     message += `==============================\n`;
     message += `Kripya mera order confirm karein!`;
 
-    const whatsappURL = `https://wa.me{WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+    
+const whatsappURL = `https://wa.me{WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+
+
     window.open(whatsappURL, '_blank');
 }
 
 function bookPartyWhatsApp() {
     let message = `*🎉 BADI PARTY / BULK ORDER - PAPA KI RASOI*\n\nNamaste! Mujhe 20 se 200 logon ke function ke liye Bati, Bafla, Kadhi, Dal, Besan Gatte, Matar Paneer, Pulao aur Fruit Cream ke catering package ke bare mein baat karni hai.`;
-    const whatsappURL = `https://wa.me{WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+    
+const whatsappURL = `https://wa.me{WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+
     window.open(whatsappURL, '_blank');
 }
