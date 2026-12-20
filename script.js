@@ -1,7 +1,7 @@
 let cart = [];
 
 // YAHAN APNA WHATSAPP NUMBER DALEIN (91 ke saath, bina + lagaye)
-const WHATSAPP_NUMBER = "919876543210"; 
+const WHATSAPP_NUMBER = "917073621379"; 
 
 function toggleMenu() {
     document.getElementById('navbar').classList.toggle('active');
