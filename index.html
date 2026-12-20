@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Papa Ki Rasoi - Fixed Thali & 4-Person Family Pack</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="top-banner">
+        👑 Shuddh Desi Ghee Halwai Swad | ₹500+ ke Order par FREE Home Delivery (Usse kam par Dukaan se Pickup)
+    </div>
+
+    <header>
+        <div class="logo">🍲 Papa Ki Rasoi</div>
+        <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+        <nav id="navbar">
+            <a href="#home" onclick="closeMenu()">Home</a>
+            <a href="#menu" onclick="closeMenu()">Fixed Menu</a>
+            <a href="#catering" onclick="closeMenu()">Party Orders</a>
+            <a href="#about" onclick="closeMenu()">About Us</a>
+            <a href="#contact" onclick="closeMenu()">Contact Us</a>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <span class="badge">No Loose Items • Sirf Taaza Fixed Thali & Family Box</span>
+            <h1>Papa Ki Rasoi</h1>
+            <p>Kande par siki Bati, Naram Bafla, Besan Gatte, Matar Paneer, Kadhi-Dal, Do Chatni, Pulao, Papad aur Shahi Fruit Cream — <strong>1 Log</strong> ya <strong>4 Logon</strong> ke complete fixed pack mein!</p>
+            <div class="hero-btns">
+                <a href="#menu" class="btn primary-btn">🍱 Thali & Family Pack Dekhein</a>
+                <a href="#catering" class="btn secondary-btn">🎉 Badi Party (20-200 Log)</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="feature-box">
+            <h3>👤 1 Log & 👨‍👩‍👧‍👦 4 Log Packs</h3>
+            <p>Akele khane ke liye Fixed Thali aur parivar ke liye ₹500 se Complete Box.</p>
+        </div>
+        <div class="feature-box">
+            <h3>🛵 Delivery Rule (₹500+)</h3>
+            <p>₹500 ya usse zyada ke order par Free Delivery, kam par Dukaan se Pickup.</p>
+        </div>
+        <div class="feature-box">
+            <h3>🧈 100% Shuddh Desi Ghee</h3>
+            <p>Bati, Bafla aur Choorma mein sirf asli desi ghee aur ghar ke masale.</p>
+        </div>
+    </section>
+
+    <section id="menu" class="menu-section">
+        <h2 class="section-title">📜 Papa Ki Rasoi — Fixed Menu</h2>
+        <p class="section-subtitle">Hum alag-alag khuli sabzi nahi bhejte. Apni zaroorat ke hisab se 1 Log ki Thali ya 4 Logon ka Box chunein.</p>
+        
+        <div class="menu-layout">
+            <div class="menu-list-area">
+                
+                <h3 class="category-title">👤 1 Log (Single Person) Fixed Thali</h3>
+                <div class="cards-grid">
+                    
+                    <div class="package-card">
+                        <div class="pkg-header">
+                            <span class="tag">1 Person • Regular</span>
+                            <span class="price">₹140</span>
+                        </div>
+                        <h4>1. Regular Bati-Bafla Thali</h4>
+                        <ul class="pkg-items">
+                            <li>✅ 2 Desi Ghee Bati + 1 Naram Bafla</li>
+                            <li>✅ Panchmel Dal + Rajasthani Kadhi</li>
+                            <li>✅ Do Chatni (Lehsun + Hari) & Papad</li>
+                        </ul>
+                        <button class="btn add-btn full-width-btn" onclick="addToCart('1 Log: Regular Bati-Bafla Thali', 140, 1)">+ Add Thali (₹140)</button>
+                    </div>
+
+                    <div class="package-card">
+                        <div class="pkg-header">
+                            <span class="tag gold-tag">1 Person • Shahi</span>
+                            <span class="price">₹210</span>
+                        </div>
+                        <h4>2. Shahi Halwai Special Thali</h4>
+                        <ul class="pkg-items">
+                            <li>✅ 2 Desi Ghee Bati + 1 Naram Bafla</li>
+                            <li>✅ Besan Gatte <strong>ya</strong> Matar Paneer</li>
+                            <li>✅ Dal, Kadhi, Matar Pulao, Do Chatni, Papad</li>
+                            <li>✅ Meetha: 1 Bowl Shahi Fruit Cream</li>
+                        </ul>
+                        <button class="btn add-btn full-width-btn" onclick="addToCart('1 Log: Shahi Halwai Thali', 210, 1)">+ Add Shahi Thali (₹210)</button>
+                    </div>
+
+                </div>
+
+                <h3 class="category-title" style="margin-top: 35px;">👨‍👩‍👧‍👦 4 Log (Family Box) — Free Home Delivery</h3>
+                <div class="cards-grid">
+                    
+                    <div class="package-card popular-card">
+                        <div class="pkg-header">
+                            <span class="tag">4 Persons • Budget Pack</span>
+                            <span class="price">₹500</span>
+                        </div>
+                        <h4>3. Parivar Complete Box (4 Log)</h4>
+                        <ul class="pkg-items">
+                            <li>✅ 8 Desi Ghee Bati + 4 Naram Ghee Bafla</li>
+                            <li>✅ Special Sabzi (Besan Gatte <strong>ya</strong> Matar Masala)</li>
+                            <li>✅ Panchmel Dal + Rajasthani Kadhi Pakoda</li>
+                            <li>✅ Shahi Matar Pulao + Do Chatni + 4 Papad</li>
+                        </ul>
+                        <button class="btn add-btn full-width-btn" onclick="addToCart('4 Log: Parivar Complete Box', 500, 4)">+ Add Family Box (₹500)</button>
+                    </div>
+
+                    <div class="package-card premium-card">
+                        <div class="pkg-header">
+                            <span class="tag gold-tag">👑 4 Persons • Shahi Feast</span>
+                            <span class="price">₹750</span>
+                        </div>
+                        <h4>4. Shahi Maharaja Family Feast (4 Log)</h4>
+                        <ul class="pkg-items">
+                            <li>✅ 8 Ghee Bati + 4 Shahi Ghee Bafla</li>
+                            <li>✅ <strong>Dono Sabzi:</strong> Matar Paneer + Besan Gatte</li>
+                            <li>✅ Panchmel Dal + Kadhi + Shahi Pulao</li>
+                            <li>✅ Do Chatni (Lehsun & Hari) + 4 Masala Papad</li>
+                            <li>✅ Meetha: 4 Bowl Shahi Dry-Fruit Cream</li>
+                        </ul>
+                        <button class="btn add-btn full-width-btn" onclick="addToCart('4 Log: Shahi Maharaja Feast', 750, 4)">+ Add Shahi Feast (₹750)</button>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="cart-box" id="bill-section">
+                <h3>🧾 Aapka Live Bill</h3>
+                <ul class="cart-items" id="cart-items">
+                    <li class="empty-msg">Abhi koi Thali ya Pack add nahi kiya gaya hai...</li>
+                </ul>
+
+                <div id="delivery-notice" class="notice-box info-notice">
+                    ℹ️ ₹500 se upar ke order par Free Home Delivery milegi.
+                </div>
+
+                <div class="bill-summary">
+                    <div class="summary-row">
+                        <span>Kul Log (Total Persons):</span>
+                        <strong><span id="total-persons">0</span> Log</strong>
+                    </div>
+                    <div class="summary-row">
+                        <span>Order Type:</span>
+                        <strong id="order-mode" style="color: #d35400;">-</strong>
+                    </div>
+                    <div class="total-price">
+                        <span>Grand Total:</span>
+                        <span>₹<span id="total-amount">0</span></span>
+                    </div>
+                </div>
+                
+                <input type="text" id="cust-name" class="customer-input" placeholder="Aapka Shubh Naam *" required>
+                <input type="tel" id="cust-phone" class="customer-input" placeholder="Mobile Number *" required>
+                <textarea id="cust-address" class="customer-input" rows="2" placeholder="Address (Agar Takeaway hai to 'Dukaan Pickup' likhein) *" required></textarea>
+                <input type="text" id="cust-note" class="customer-input" placeholder="Sabzi Choice / Time (Jaise: Besan Gatte chahiye, 8 PM)">
+                
+                <button class="btn whatsapp-btn" onclick="placeOrderWhatsApp()">
+                    📲 Place Order on WhatsApp
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section id="catering" class="catering-section">
+        <div class="catering-box">
+            <h2 class="section-title" style="margin-bottom: 15px;">🎉 20 se 200+ Logon Ke Liye Party & Catering</h2>
+            <p>Shaadi, janamdin, pooja ya party (20, 30, 100 ya 200 logon) ke liye <strong>Papa Ki Rasoi</strong> garma-garam Bati, Bafla, Kadhi, Dal, Besan Gatte, Matar Paneer, Pulao aur Fruit Cream ka poora halwai intezam karti hai.</p>
+            <button class="btn primary-btn" style="margin-top: 20px;" onclick="bookPartyWhatsApp()">📲 Badi Party Ke Liye WhatsApp Karein</button>
+        </div>
+    </section>
+
+    <section id="about" class="about-section">
+        <h2 class="section-title">👨‍🍳 About Us — Papa Ki Rasoi</h2>
+        <div class="about-content">
+            <p><strong>Papa Ki Rasoi</strong> mein har order par taaza aur shuddh desi ghee ka khana taiyar hota hai. Hum khuli sabzi ki jagah <strong>1 Log ki Fixed Thali</strong> aur <strong>4 Logon ka Complete Family Box</strong> banate hain taaki aapko har baar poora aur santulit halwai swad mile.</p>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <h2 class="section-title">📞 Contact Us (Sampark Karein)</h2>
+        <div class="contact-grid">
+            <div class="contact-card">
+                <h4>📍 Hamara Pata</h4>
+                
+                <p>badi sabji mandi,kamaroh ke mandir ke pass ,papa ki rasoi ,baran</p>
+            </div>
+            <div class="contact-card">
+                <h4>📞 Phone & WhatsApp</h4>
+                <p>+91 9413651379</p>
+            </div>
+            <div class="contact-card">
+                <h4>⏰ Timing</h4>
+                <p>Subah 11:00 AM se Raat 11:00 PM tak</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Papa Ki Rasoi. All Rights Reserved.</p>
+    </footer>
+
+    <!-- JavaScript File Link -->
+    <script src="script.js"></script>
+</body>
+</html>
