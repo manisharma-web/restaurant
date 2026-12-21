@@ -511,14 +511,14 @@ footer h3 {
     cursor: pointer;
 }
 
-@media (max-width: 850px) {
+/* @media (max-width: 850px) {
     .menu-layout {
         grid-template-columns: 1fr;
     }
     .cart-box {
         position: static;
     }
-}
+} */
 
 @media (max-width: 768px) {
     .menu-toggle {
@@ -560,5 +560,49 @@ footer h3 {
 
     .hero-btns .btn {
         width: 100%;
+    }
+}
+
+
+/* Mobile Cart Bar Fix */
+.mobile-cart-bar {
+    display: none;
+}
+
+@media (max-width: 850px) {
+    .mobile-cart-bar {
+        display: none;
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        background-color: #25D366;
+        color: white;
+        padding: 14px 12px;
+        justify-content: space-between;
+        align-items: center;
+        gap: 8px;
+        font-size: 13px;
+        font-weight: bold;
+        z-index: 1001;
+        cursor: pointer;
+    }
+
+    body {
+        padding-bottom: 75px;
+    }
+
+    .cart-box {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .bill-summary {
+        width: 100%;
+        overflow-wrap: anywhere;
+    }
+
+    .total-price {
+        font-size: 19px;
     }
 }
